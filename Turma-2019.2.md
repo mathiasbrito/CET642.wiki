@@ -1,0 +1,8 @@
+#Equipes
+
+|---|----------------------------------------------------------------|---------------------------------------|
+| 0 | 201910279 DANIEL LAGO NANO E SILVA                             | 201820062 LUCA SACRAMENTO DE OLIVEIRA |
+| 1 | 201910282 IGOR LIMA ROCHA                                      | 201910671 MURILLO BARBOSA SANTOS      |
+| 2 | 201820064 MARCUS VINICIUS BITENCOURT DO CARMO                  | 201910284 ISAAC NASCIMENTO LIMA       |
+| 3 | 201910287 VALCIRIO FRANCISCO DE SOUZA VANDERLEI SILVA TERCEIRO | 201820065 MATHEUS MIRANDA BRANDAO     |
+| 4 | 201910667 EVILIM GABRIELA DE ARAUJO PORTUGAL                   | 201911006 RAPHAEL ANTONIO DALTO VIANA |
