@@ -1,5 +1,6 @@
 #Equipes
 
+||||
 |---|----------------------------------------------------------------|---------------------------------------|
 | 0 | 201910279 DANIEL LAGO NANO E SILVA                             | 201820062 LUCA SACRAMENTO DE OLIVEIRA |
 | 1 | 201910282 IGOR LIMA ROCHA                                      | 201910671 MURILLO BARBOSA SANTOS      |
