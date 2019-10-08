@@ -4,8 +4,10 @@ Aqui você encontra uma lista de softwares simuladores de circuitos digitais que
 
 ## On-line 
 
+
 - [Logic.ly](https://logic.ly)
 - [Simulator.io](https://simulator.io/board)
+- [Circuit Lab](https://www.circuitlab.com) **(Pago)**
 
 # Equipes
 
