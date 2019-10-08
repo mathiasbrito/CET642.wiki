@@ -1,3 +1,11 @@
+# Simladores de Circuitos Digitais
+
+Aqui você encontra uma lista de softwares simuladores de circuitos digitais que podem ser utilizados para implementar os exemplos e exercícios vistos em sala de aula.
+
+## On-line 
+
+- [Logic.ly](https://logic.ly)
+
 # Equipes
 
 ||||
