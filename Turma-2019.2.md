@@ -4,8 +4,8 @@ Aqui você encontra uma lista de softwares simuladores de circuitos digitais que
 
 ## On-line 
 
-- [Lush Projects Circuit.js](https://lushprojects.com/circuitjs/circuitjs.html) (**Nosso Candidato**)
-- [PartSim](https://www.partsim.com)
+- [Lush Projects Circuit.js](https://lushprojects.com/circuitjs/circuitjs.html) (**Bom Candidato**)
+- [PartSim](https://www.partsim.com)(**Bom Candidato**)
 - [Logic.ly](https://logic.ly)
 - [Simulator.io](https://simulator.io/board)
 - [Circuit Lab](https://www.circuitlab.com) **(Pago)**
