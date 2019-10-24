@@ -1,4 +1,24 @@
-# Simladores de Circuitos Digitais
+- [Material de Estudo](#material-de-estudo)
+  * [Slides](#slides)
+  * [Vídeo Aulas e Documentários](#v-deo-aulas-e-document-rios)
+- [Simladores de Circuitos Digitais](#simladores-de-circuitos-digitais)
+  * [On-line](#on-line)
+- [Equipes](#equipes)
+
+
+# Material de Estudo
+
+## Slides
+
+[Funções Lógicas e Portas Lógicas - Por José Baranauskas](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Funcoes-Logicas-Portas-Logicas.pdf)
+
+## Vídeo Aulas
+
+[A História do Número 1](https://youtu.be/3rijdn6L9sQ) (**Documentário**)
+
+[Geroge Boole: O Gênia da Lógica](https://youtu.be/kT8Ybww38AI) (**Documentário**)
+
+# Simuladores de Circuitos Digitais
 
 Aqui você encontra uma lista de softwares simuladores de circuitos digitais que podem ser utilizados para implementar os exemplos e exercícios vistos em sala de aula.
 
