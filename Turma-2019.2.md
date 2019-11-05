@@ -10,7 +10,9 @@
 
 ## Slides
 
-[Funções Lógicas e Portas Lógicas - Por José Baranauskas](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Funcoes-Logicas-Portas-Logicas.pdf)
+[Funções Lógicas e Portas Lógicas - Por José Baranauskas (USP)](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Funcoes-Logicas-Portas-Logicas.pdf)
+
+[Simplificações e Mapa de Karnaugh - Por José Baranauskas (USP)](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Algebra-Boole-Simplificacao-Circuitos.pdf)
 
 ## Vídeo Aulas
 
