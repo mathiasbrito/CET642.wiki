@@ -10,7 +10,9 @@
 
 ## Slides
 
-[Funções Lógicas e Portas Lógicas - Por José Baranauskas (USP)](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Funcoes-Logicas-Portas-Logicas.pdf)
+[Funções Lógicas e Portas Lógicas - Por Prof. José Baranauskas (USP)](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Funcoes-Logicas-Portas-Logicas.pdf)
+
+[Sistema Numéricos e Representação Interna dos Dados no Computador - Por. Prof Roberto Willrich (UFSC)](http://www.inf.ufsc.br/~roberto.willrich/Ensino/INE5602/restrito/ii-cap2.PDF)
 
 [Simplificações e Mapa de Karnaugh - Por José Baranauskas (USP)](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Algebra-Boole-Simplificacao-Circuitos.pdf)
 
