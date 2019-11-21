@@ -1,5 +1,5 @@
 - [Material de Estudo](#material-de-estudo)
-  * [Slides](#slides)
+  * [Slides](#slides-e-pdfs)
   * [Vídeo Aulas e Documentários](#v-deo-aulas-e-document-rios)
 - [Simladores de Circuitos Digitais](#simladores-de-circuitos-digitais)
   * [On-line](#on-line)
@@ -8,13 +8,15 @@
 
 # Material de Estudo
 
-## Slides
+## Slides e PDFs
 
 [Funções Lógicas e Portas Lógicas - Por Prof. José Baranauskas (USP)](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Funcoes-Logicas-Portas-Logicas.pdf)
 
 [Sistema Numéricos e Representação Interna dos Dados no Computador - Por. Prof Roberto Willrich (UFSC)](http://www.inf.ufsc.br/~roberto.willrich/Ensino/INE5602/restrito/ii-cap2.PDF)
 
 [Simplificações e Mapa de Karnaugh - Por José Baranauskas (USP)](http://dcm.ffclrp.usp.br/~augusto/teaching/aba/AB-Algebra-Boole-Simplificacao-Circuitos.pdf)
+
+[Curso de Eletrônica Digital - Centro Paula Souza - Gov. de São Paulo](http://eletro.g12.br/arquivos/materiais/eletronica4.pdf)
 
 ## Vídeo Aulas
 
