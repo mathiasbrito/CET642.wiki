@@ -30,6 +30,8 @@ Aqui você encontra uma lista de softwares simuladores de circuitos digitais que
 
 ## On-line 
 
+- [TinkerCad](https://www.tinkercad.com/join)
+- [Fritzing](https://fritzing.org)
 - [Lush Projects Circuit.js](https://lushprojects.com/circuitjs/circuitjs.html) (**Bom Candidato**)
 - [PartSim](https://www.partsim.com)(**Bom Candidato**)
 - [Logic.ly](https://logic.ly)
