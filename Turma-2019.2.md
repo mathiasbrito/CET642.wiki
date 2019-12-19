@@ -29,7 +29,7 @@
 Aqui você encontra uma lista de softwares simuladores de circuitos digitais que podem ser utilizados para implementar os exemplos e exercícios vistos em sala de aula.
 
 ## On-line 
-
+- [EDA Playground - VHDL Support](https://www.edaplayground.com)
 - [TinkerCad](https://www.tinkercad.com/join)
 - [Fritzing](https://fritzing.org)
 - [Lush Projects Circuit.js](https://lushprojects.com/circuitjs/circuitjs.html) (**Bom Candidato**)
